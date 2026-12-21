@@ -2,7 +2,7 @@
 name = "iflyface"
 version = "0.1.0"
 description = ""
-authors = ["p0ise <changelf@163.com>"]
+authors = ["p0ise"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
